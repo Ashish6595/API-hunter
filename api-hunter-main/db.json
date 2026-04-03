@@ -1,0 +1,21 @@
+{
+  "products": [
+    {
+      "imageUrl": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIALcAxAMBIgACEQEDEQH/xAAbAAACAwEBAQAAAAAAAAAAAAADBAACBQYBB//EAD0QAAIBAwMBBgQFAwMDAwUAAAECAwARIQQSMUEFEyJRYYEycZGhFLHB0fAjQuEGYvEzUoKSorIVJENjcv/EABoBAAMBAQEBAAAAAAAAAAAAAAIDBAEFAAb/xAAwEQABAwIEAwcFAAMBAAAAAAABAAIRAyESMUHwBFFhEyJxgZGhsULB0eHxBSMyFP/aAAwDAQACEQMRAD8A5KOaSQi+nQlvhBxfj2q2p1EgDRmY7CxFkO4j1sM9BSlzHAAyGVnbwM1s2yQR8iMXqafuO8IkLX4WNWBznBxyB59c3rnMZck6LqF4qQ0iZjyMx4/rzTSgvI7zOgVRvLMwHdi+LDqT0Fe6XVrJvD7leWwL2N1Ww9LEcXB9KBInfpFIqQJEB4DLMQXcHBOLm33+gpnV6zTwwJvO2crufbIQtxYXFzfoPpRkl2YVFNjYDHOAGeW/Lkr6cNKDNpnOm0wBA1UgVnlAHiW30tfHnzm0uv0kcKRQSsgjYBotPAQ9/wC0kC2fmaydf2k8kQjlvbeSFddovfFrfPjnHNImbUr4I40QqLgRgHryWvzk5+9E3hy8S7fmsfxeB2Fue9F0K9qdoaklS0ccSjuFGotvJvxwOSf80UdptHpxpOzzHLHHYyXcALk4xYi5HmfpXNSdq68yF3ki3s28MyqSD5gm/kD/AMmg6jX66acaiXUlpNwPiHUcXxmmt4PKQFM7jCMnXn+67hdDD2/pSiyLB",
+      "title": "asa",
+      "price": "123",
+      "id": 1
+    }
+  ],
+  "login": [
+
+  ],
+  "register": [
+    {
+      "name": "kinu",
+      "email": "krindakyada@gmail.com",
+      "password": "2626",
+      "id": 2
+    }
+  ]
+}
